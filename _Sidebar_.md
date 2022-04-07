@@ -20,4 +20,5 @@
 - <a href="https://github.com/dltmdrbtjd/HANG/wiki/%EC%84%9C%EB%B2%84%EC%9A%94%EC%B2%AD-%EC%B5%9C%EC%86%8C%ED%99%94">서버에 요청을 줄일 방법은 무엇일까?</a>
 - <a href="https://github.com/dltmdrbtjd/HANG/wiki/%EB%A6%AC%EB%8D%95%EC%8A%A4-%EC%BD%94%EB%93%9C-%EA%B0%9C%EC%84%A0">어떻게하면 리덕스 코드를 줄일수 있을까?</a>
 ### ⚽ Trouble Shooting
-- <a href="https://github.com/dltmdrbtjd/HANG/wiki/%EB%A1%9C%EA%B7%B8%EC%9D%B8-%ED%86%A0%ED%81%B0-%EA%B4%80%EB%A0%A8%EB%AC%B8%EC%A0%9C">로그인 토큰 관련</a>
+- <a href="https://github.com/dokyunglee0905/makehabit_FE/wiki/%F0%9F%8C%9F-%EC%B5%9C%EC%A0%81%ED%99%94-%EC%9E%91%EC%97%85-%F0%9F%8C%9F">최적화 작업</a>
+- <a href="https://github.com/dokyunglee0905/makehabit_FE/wiki/interceptor">interceptor</a>
