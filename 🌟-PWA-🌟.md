@@ -13,7 +13,7 @@ CRA를 하는 과정에서 manifest.json이 기본적으로 생성기 때문에 
 3) 해당 파일 중 pwabuilder-sw.js 파일을 public 폴더에 넣어준다.  
 
 ## 4. index.html 수정
-pwabuilder 깃허브 : https://github.com/pwa-builder/pwabuilder-web/blob/V2/src/assets/next-steps.md   
+- pwabuilder 깃허브 : https://github.com/pwa-builder/pwabuilder-web/blob/V2/src/assets/next-steps.md   
 
 여기에서 4, 5번에 있는 코드를 index.html head 있는 부분에 복붙해준다.  
 5번은 head 끝에 넣어줘야 한다.  
