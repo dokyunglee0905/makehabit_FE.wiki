@@ -83,3 +83,6 @@ jobs:
 ```
 
 ## 3. github > Settings > Secrets > Actions 에 필요 정보 등록
+
+![image](https://user-images.githubusercontent.com/97431034/162227576-00222509-1d81-4f04-8f4a-d2a4089d542b.png)
+
