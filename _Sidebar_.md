@@ -1,12 +1,12 @@
 # Front-End
 ### 📌 Project
 - <a href="https://github.com/dokyunglee0905/makehabit_FE/wiki/%EC%A3%BC%EC%9A%94-%EA%B8%B0%EB%8A%A5">주요 기능 소개</a>
-- <a href="https://github.com/dokyunglee0905/makehabit_FE/wiki/%EA%B8%B0%EC%88%A0-%EC%84%A0%EC%A0%95-%EC%9D%B4%EC%9C%A0">기술 선정 이유</a>
-- <a href="https://github.com/dokyunglee0905/makehabit_FE/wiki/%EA%B8%B0%EC%88%A0-%ED%8A%B9%EC%9E%A5%EC%A0%90">기술 특장점</a>
+- <a href="https://github.com/dokyunglee0905/makehabit_FE/wiki/%EA%B8%B0%EC%88%A0-%EC%84%A0%EC%A0%95%EA%B3%BC-%EC%9D%B4%EC%9C%A0">기술 선정 이유</a>
+- <a href="https://github.com/dokyunglee0905/makehabit_FE/wiki/%EA%B8%B0%EC%88%A0-%EC%9E%A5%EC%A0%90">기술 특장점</a>
 ### 📄 Rules 
-- <a href="https://github.com/dokyunglee0905/makehabit_FE/wiki/Rules">그라운드 룰</a>
+- <a href="https://github.com/dokyunglee0905/makehabit_FE/wiki/%EA%B7%9C%EC%B9%99">그라운드 룰</a>
 - <a href="https://github.com/dokyunglee0905/makehabit_FE/wiki/PR">PR</a>
-- <a href="https://github.com/dokyunglee0905/makehabit_FE/wiki/%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98">코딩 컨벤션</a>
+- <a href="https://github.com/dokyunglee0905/makehabit_FE/wiki/%EC%BD%94%EB%94%A9%EC%BB%A8%EB%B2%A4%EC%85%98">코딩 컨벤션</a>
 ### 📚 Documents
 - <a href="https://github.com/dokyunglee0905/makehabit_FE/wiki/PWA-%EB%9E%80%3F">PWA</a>
 - <a href="https://github.com/dokyunglee0905/makehabit_FE/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%84%A4%EC%A0%95-%EB%B0%A9%EB%B2%95">프로젝트 설정</a>
