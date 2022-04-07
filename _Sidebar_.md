@@ -11,4 +11,4 @@
 - <a href="https://github.com/dokyunglee0905/makehabit_FE/wiki/interceptor">로그인 후 토큰관리</a>
 - <a href="https://github.com/dokyunglee0905/makehabit_FE/wiki/%F0%9F%8C%9F-%EC%B5%9C%EC%A0%81%ED%99%94-%EC%9E%91%EC%97%85-%F0%9F%8C%9F">최적화 작업</a>
 - <a href="https://github.com/dokyunglee0905/makehabit_FE/wiki/%F0%9F%93%9C%EC%82%AC%EC%9A%A9%EC%84%B1-%EC%9E%91%EC%97%85%F0%9F%93%9C">사용성 작업</a> <br/>
-<a href="https://github.com/dokyunglee0905/makehabit_FE/wiki/%F0%9F%93%9C%EC%82%AC%EC%9A%A9%EC%84%B1-%EC%9E%91%EC%97%85%F0%9F%93%9C">1) tolocalstring 활용</a> 
+<a href="https://github.com/dokyunglee0905/makehabit_FE/wiki/tolocalstring-%ED%99%9C%EC%9A%A9">1) tolocalstring 활용</a> 
