@@ -12,4 +12,4 @@
 - <a href="https://github.com/dokyunglee0905/makehabit_FE/wiki/%F0%9F%8C%9F-%EC%B5%9C%EC%A0%81%ED%99%94-%EC%9E%91%EC%97%85-%F0%9F%8C%9F">최적화 작업</a>
 - <a href="https://github.com/dokyunglee0905/makehabit_FE/wiki/%EC%BA%90%EB%A6%AD%ED%84%B0-%EC%95%84%EC%9D%B4%ED%85%9C-%EC%9E%A5%EC%B0%A9-%EB%A6%AC%EC%85%8B-%EC%9D%B4%EC%8A%88">캐릭터 장비 리셋 버튼 이슈</a>
 - <a href="https://github.com/dokyunglee0905/makehabit_FE/wiki/%F0%9F%93%9C%EC%82%AC%EC%9A%A9%EC%84%B1-%EC%9E%91%EC%97%85%F0%9F%93%9C">사용성 작업</a> <br/>
-<a href="https://github.com/dokyunglee0905/makehabit_FE/wiki/tolocalstring-%ED%99%9C%EC%9A%A9">1) toLocaleString 활용</a> 
+<a href="https://github.com/dokyunglee0905/makehabit_FE/wiki/toLocaleString-%ED%99%9C%EC%9A%A9">1) toLocaleString 활용</a> 
