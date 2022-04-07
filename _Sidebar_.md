@@ -4,7 +4,7 @@
 ### 👥 협업 
 - <a href="https://github.com/dokyunglee0905/makehabit_FE/wiki/%EA%B7%9C%EC%B9%99">5조 그라운드룰</a>
 ### 📚 사용기술
-- <a href="https://github.com/dokyunglee0905/makehabit_FE/wiki/%F0%9F%8C%9F-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%82%AC%EC%9A%A9-%EB%9D%BC%EC%9D%B4%EB%B8%8C%EB%9F%AC%EB%A6%AC-%F0%9F%8C%9F">프로젝트 사용 라이브러리</a>
+- <a href="https://github.com/dokyunglee0905/makehabit_FE/wiki/%F0%9F%8C%9F-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%82%AC%EC%9A%A9-%EB%9D%BC%EC%9D%B4%EB%B8%8C%EB%9F%AC%EB%A6%AC-%F0%9F%8C%9F">라이브러리</a>
 - <a href="https://github.com/dokyunglee0905/makehabit_FE/wiki/%F0%9F%8C%9F-PWA-%F0%9F%8C%9F">PWA</a>
 - <a href="https://github.com/dokyunglee0905/makehabit_FE/wiki/%F0%9F%8C%9F-CI-CD-%F0%9F%8C%9F">CI/CD</a>
 ### ⚽ Trouble Shooting
