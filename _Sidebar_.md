@@ -2,7 +2,7 @@
 ### 📌 Project
 - <a href="https://github.com/dokyunglee0905/makehabit_FE/wiki/%EC%A3%BC%EC%9A%94-%EA%B8%B0%EB%8A%A5">주요 기능 소개</a>
 - <a href="https://github.com/dokyunglee0905/makehabit_FE/wiki/%EA%B8%B0%EC%88%A0-%EC%84%A0%EC%A0%95%EA%B3%BC-%EC%9D%B4%EC%9C%A0">기술 선정 이유</a>
-- <a href="https://github.com/dokyunglee0905/makehabit_FE/wiki/%EA%B8%B0%EC%88%A0-%EC%9E%A5%EC%A0%90">기술 특장점</a>
+- <a href="https://github.com/dokyunglee0905/makehabit_FE/wiki/%EA%B8%B0%EC%88%A0-%EC%9E%A5%EC%A0%90">기술 장점</a>
 ### 📄 Rules 
 - <a href="https://github.com/dokyunglee0905/makehabit_FE/wiki/%EA%B7%9C%EC%B9%99">그라운드 룰</a>
 - <a href="https://github.com/dokyunglee0905/makehabit_FE/wiki/PR">PR</a>
